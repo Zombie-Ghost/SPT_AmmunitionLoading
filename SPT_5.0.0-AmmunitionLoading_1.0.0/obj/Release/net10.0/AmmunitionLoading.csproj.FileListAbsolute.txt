@@ -1,0 +1,12 @@
+F:\新建文件夹\AmmunitionLoading\bin\Release\net10.0\AmmunitionLoading.deps.json
+F:\新建文件夹\AmmunitionLoading\bin\Release\net10.0\AmmunitionLoading.dll
+F:\新建文件夹\AmmunitionLoading\bin\Release\net10.0\AmmunitionLoading.pdb
+F:\新建文件夹\AmmunitionLoading\obj\Release\net10.0\AmmunitionLoading.csproj.AssemblyReference.cache
+F:\新建文件夹\AmmunitionLoading\obj\Release\net10.0\AmmunitionLoading.GeneratedMSBuildEditorConfig.editorconfig
+F:\新建文件夹\AmmunitionLoading\obj\Release\net10.0\AmmunitionLoading.AssemblyInfoInputs.cache
+F:\新建文件夹\AmmunitionLoading\obj\Release\net10.0\AmmunitionLoading.AssemblyInfo.cs
+F:\新建文件夹\AmmunitionLoading\obj\Release\net10.0\AmmunitionLoading.csproj.CoreCompileInputs.cache
+F:\新建文件夹\AmmunitionLoading\obj\Release\net10.0\AmmunitionLoading.dll
+F:\新建文件夹\AmmunitionLoading\obj\Release\net10.0\refint\AmmunitionLoading.dll
+F:\新建文件夹\AmmunitionLoading\obj\Release\net10.0\AmmunitionLoading.pdb
+F:\新建文件夹\AmmunitionLoading\obj\Release\net10.0\ref\AmmunitionLoading.dll
